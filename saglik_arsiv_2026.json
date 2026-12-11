@@ -1,6 +1,6 @@
 [
     {
-        "id": 1796943863310,
+        "id": 1797029815545,
         "category": "mevzuat",
         "categoryLabel": "Mevzuat Yeniliği",
         "badgeColor": "bg-blue-50 text-blue-700 border-blue-200",
@@ -9,5 +9,27 @@
         "summary": "Resmi Gazete arşivinden otomatik tarandı.",
         "date": "2026-12-09",
         "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf"
+    },
+    {
+        "id": 1797029818215,
+        "category": "mevzuat",
+        "categoryLabel": "Mevzuat Yeniliği",
+        "badgeColor": "bg-blue-50 text-blue-700 border-blue-200",
+        "title": "��  �anl�urfa �li, \r\nHaliliye �l�esi S�n�rlar� ��erisinde Bulunan Baz� Ta��nmazlar ile �zerlerindeki \r\nMuhdesat�n, Eyy�biye-Haliliye Hafif Rayl� Sistem 1. A�ama Hatt� ile �anl�urfa \r\nE�itim ve Ara�t�rma Hastanesi �n� Katl� Kav�ak Projesi Kapsam�nda �anl�urfa \r\nB�y�k�ehir Belediye Ba�kanl��� Taraf�ndan Acele Kamula�t�r�lmas� Hakk�nda Karar \r\n(Karar Say�s�: 12116)",
+        "institution": "T.C. Resmi Gazete",
+        "summary": "Resmi Gazete arşivinden otomatik tarandı.",
+        "date": "2026-12-11",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf"
+    },
+    {
+        "id": 1797029818215,
+        "category": "atama",
+        "categoryLabel": "Atama Kararı",
+        "badgeColor": "bg-amber-50 text-amber-700 border-amber-200",
+        "title": "��  Cumhurba�kanl��� \r\nTaraf�ndan Yap�lan Atamalar Hakk�nda Kararlar (Karar: 2026/415, 416, 417, 418, \r\n419, 420, 421, 422, 423, 424, 425, 426, 427)",
+        "institution": "T.C. Resmi Gazete",
+        "summary": "Resmi Gazete arşivinden otomatik tarandı.",
+        "date": "2026-12-11",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf"
     }
 ]
