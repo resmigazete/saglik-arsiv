@@ -1,17 +1,6 @@
 [
     {
-        "id": 1797029815545,
-        "category": "mevzuat",
-        "categoryLabel": "Mevzuat Yeniliği",
-        "badgeColor": "bg-blue-50 text-blue-700 border-blue-200",
-        "title": "��T�rkiye �niversite Hastaneleri \r\nDayan�kl�l�k Projesine �li�kin Olarak Uluslararas� �mar ve Kalk�nma Bankas� ile \r\n�mzalanan Hibe Anla�mas�",
-        "institution": "T.C. Resmi Gazete",
-        "summary": "Resmi Gazete arşivinden otomatik tarandı.",
-        "date": "2026-12-09",
-        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf"
-    },
-    {
-        "id": 1797029818215,
+        "id": 1797116084706,
         "category": "mevzuat",
         "categoryLabel": "Mevzuat Yeniliği",
         "badgeColor": "bg-blue-50 text-blue-700 border-blue-200",
@@ -22,7 +11,7 @@
         "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf"
     },
     {
-        "id": 1797029818215,
+        "id": 1797116084706,
         "category": "atama",
         "categoryLabel": "Atama Kararı",
         "badgeColor": "bg-amber-50 text-amber-700 border-amber-200",
